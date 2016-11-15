@@ -28,9 +28,9 @@ Result: a generated release buildable Android project pushed into GitHub
 ```
     signingConfigs {
         release {
-            storeFile file("release.keystore")
+            storeFile file("release.jks")
             storePassword project.hasProperty("releaseStorePass") ? releaseStorePass : "n/a"
-            keyAlias "WattbikeAndroid1"
+            keyAlias "j2d"
             keyPassword project.hasProperty("releaseKeyPass") ? releaseKeyPass : "n/a"
         }
     }
